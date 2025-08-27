@@ -1,0 +1,7 @@
+Data Quality Report
+===================
+
+[Enrollment] total=18,229, unique_students=9,746, duplicate_id_census=15
+[Program Data] rows=70
+[Grades] unmapped letters (excluded from GPA):
+  - D-: 75
